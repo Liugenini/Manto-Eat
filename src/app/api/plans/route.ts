@@ -1,0 +1,2 @@
+import { generatePlanVariants } from '@/lib/planner-v4';
+export async function POST(request:Request){try{const text=await request.text();if(text.length>1000000)return Response.json({error:'请求过大'},{status:413});const {profile,preferences,prices,options}=JSON.parse(text);return Response.json(generatePlanVariants(profile,preferences,prices,options));}catch(e){return Response.json({error:e instanceof Error?e.message:'无法生成方案'},{status:400});}}

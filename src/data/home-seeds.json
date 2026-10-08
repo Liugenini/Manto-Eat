@@ -1,0 +1,2004 @@
+[
+  {
+    "id": "pork_001",
+    "name": "辣椒炒肉",
+    "category": "pork",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tenderloin",
+        "grams": 150
+      },
+      {
+        "foodId": "pepper",
+        "grams": 150
+      },
+      {
+        "foodId": "garlic",
+        "grams": 8
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_002",
+    "name": "四季豆炒肉",
+    "category": "pork",
+    "cookTime": 18,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tenderloin",
+        "grams": 140
+      },
+      {
+        "foodId": "green-beans",
+        "grams": 180
+      },
+      {
+        "foodId": "garlic",
+        "grams": 8
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_003",
+    "name": "青椒肉丝",
+    "category": "pork",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tenderloin",
+        "grams": 150
+      },
+      {
+        "foodId": "pepper",
+        "grams": 150
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_004",
+    "name": "芹菜炒肉",
+    "category": "pork",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tenderloin",
+        "grams": 150
+      },
+      {
+        "foodId": "celery",
+        "grams": 170
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_005",
+    "name": "木耳炒肉",
+    "category": "pork",
+    "cookTime": 16,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tenderloin",
+        "grams": 150
+      },
+      {
+        "foodId": "wood-ear-soaked",
+        "grams": 80
+      },
+      {
+        "foodId": "pepper",
+        "grams": 80
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_006",
+    "name": "香菇炒肉",
+    "category": "pork",
+    "cookTime": 16,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tenderloin",
+        "grams": 150
+      },
+      {
+        "foodId": "mushroom",
+        "grams": 130
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_007",
+    "name": "莴笋炒肉",
+    "category": "pork",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tenderloin",
+        "grams": 150
+      },
+      {
+        "foodId": "celtuce",
+        "grams": 180
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_008",
+    "name": "洋葱炒肉",
+    "category": "pork",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tenderloin",
+        "grams": 150
+      },
+      {
+        "foodId": "onion",
+        "grams": 150
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_009",
+    "name": "蒜苔炒肉",
+    "category": "pork",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tenderloin",
+        "grams": 150
+      },
+      {
+        "foodId": "garlic-sprouts",
+        "grams": 170
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_010",
+    "name": "豆角炒肉",
+    "category": "pork",
+    "cookTime": 18,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tenderloin",
+        "grams": 140
+      },
+      {
+        "foodId": "long-beans",
+        "grams": 180
+      },
+      {
+        "foodId": "garlic",
+        "grams": 8
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_011",
+    "name": "白菜炒肉",
+    "category": "pork",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "pork",
+        "grams": 140
+      },
+      {
+        "foodId": "cabbage",
+        "grams": 220
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "pork_012",
+    "name": "花菜炒肉",
+    "category": "pork",
+    "cookTime": 17,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tenderloin",
+        "grams": 140
+      },
+      {
+        "foodId": "cauliflower",
+        "grams": 200
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_013",
+    "name": "冬瓜肉片",
+    "category": "pork",
+    "cookTime": 18,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "pork",
+        "grams": 140
+      },
+      {
+        "foodId": "winter-melon",
+        "grams": 250
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "pork_014",
+    "name": "平菇炒肉",
+    "category": "pork",
+    "cookTime": 16,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tenderloin",
+        "grams": 140
+      },
+      {
+        "foodId": "oyster-mushroom",
+        "grams": 180
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_015",
+    "name": "鱼香肉丝",
+    "category": "pork",
+    "cookTime": 20,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tenderloin",
+        "grams": 150
+      },
+      {
+        "foodId": "wood-ear-soaked",
+        "grams": 60
+      },
+      {
+        "foodId": "carrot",
+        "grams": 70
+      },
+      {
+        "foodId": "pepper",
+        "grams": 70
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_016",
+    "name": "低油回锅肉",
+    "category": "pork",
+    "cookTime": 22,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "pork-belly",
+        "grams": 120
+      },
+      {
+        "foodId": "pepper",
+        "grams": 150
+      },
+      {
+        "foodId": "onion",
+        "grams": 50
+      },
+      {
+        "foodId": "oil",
+        "grams": 4
+      }
+    ]
+  },
+  {
+    "id": "pork_017",
+    "name": "肉末茄子",
+    "category": "pork",
+    "cookTime": 20,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "ground-pork",
+        "grams": 100
+      },
+      {
+        "foodId": "eggplant",
+        "grams": 220
+      },
+      {
+        "foodId": "garlic",
+        "grams": 8
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "pork_018",
+    "name": "肉末豆腐",
+    "category": "pork",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "ground-pork",
+        "grams": 80
+      },
+      {
+        "foodId": "tofu",
+        "grams": 200
+      },
+      {
+        "foodId": "garlic",
+        "grams": 6
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "beef_001",
+    "name": "番茄牛腩",
+    "category": "beef",
+    "cookTime": 60,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "beef-brisket",
+        "grams": 160
+      },
+      {
+        "foodId": "tomato",
+        "grams": 220
+      },
+      {
+        "foodId": "onion",
+        "grams": 60
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "beef_002",
+    "name": "土豆炖牛肉",
+    "category": "beef",
+    "cookTime": 50,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "beef",
+        "grams": 150
+      },
+      {
+        "foodId": "potato",
+        "grams": 180
+      },
+      {
+        "foodId": "carrot",
+        "grams": 80
+      },
+      {
+        "foodId": "onion",
+        "grams": 50
+      }
+    ]
+  },
+  {
+    "id": "beef_003",
+    "name": "青椒牛肉",
+    "category": "beef",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "beef",
+        "grams": 130
+      },
+      {
+        "foodId": "pepper",
+        "grams": 160
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "beef_004",
+    "name": "芹菜牛肉",
+    "category": "beef",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "beef",
+        "grams": 130
+      },
+      {
+        "foodId": "celery",
+        "grams": 170
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "beef_005",
+    "name": "洋葱炒牛肉",
+    "category": "beef",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "beef",
+        "grams": 130
+      },
+      {
+        "foodId": "onion",
+        "grams": 160
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "beef_006",
+    "name": "西兰花牛肉",
+    "category": "beef",
+    "cookTime": 17,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "beef",
+        "grams": 130
+      },
+      {
+        "foodId": "broccoli",
+        "grams": 180
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "beef_007",
+    "name": "番茄牛肉",
+    "category": "beef",
+    "cookTime": 20,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "beef",
+        "grams": 130
+      },
+      {
+        "foodId": "tomato",
+        "grams": 200
+      },
+      {
+        "foodId": "onion",
+        "grams": 50
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "beef_008",
+    "name": "黑椒牛肉",
+    "category": "beef",
+    "cookTime": 16,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "beef",
+        "grams": 130
+      },
+      {
+        "foodId": "onion",
+        "grams": 100
+      },
+      {
+        "foodId": "pepper",
+        "grams": 80
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "beef_009",
+    "name": "香菜牛肉",
+    "category": "beef",
+    "cookTime": 15,
+    "prep": false,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "beef",
+        "grams": 130
+      },
+      {
+        "foodId": "coriander",
+        "grams": 80
+      },
+      {
+        "foodId": "fresh-chili",
+        "grams": 40
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "beef_010",
+    "name": "小炒黄牛肉",
+    "category": "beef",
+    "cookTime": 16,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "beef",
+        "grams": 130
+      },
+      {
+        "foodId": "pepper",
+        "grams": 100
+      },
+      {
+        "foodId": "fresh-chili",
+        "grams": 50
+      },
+      {
+        "foodId": "celery",
+        "grams": 50
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "beef_011",
+    "name": "萝卜炖牛肉",
+    "category": "beef",
+    "cookTime": 55,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "beef",
+        "grams": 150
+      },
+      {
+        "foodId": "white-radish",
+        "grams": 220
+      },
+      {
+        "foodId": "ginger",
+        "grams": 8
+      }
+    ]
+  },
+  {
+    "id": "chicken_001",
+    "name": "香菇焖鸡",
+    "category": "chicken",
+    "cookTime": 30,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "chicken-thigh",
+        "grams": 160
+      },
+      {
+        "foodId": "mushroom",
+        "grams": 120
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "chicken_002",
+    "name": "土豆焖鸡",
+    "category": "chicken",
+    "cookTime": 30,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "chicken-thigh",
+        "grams": 160
+      },
+      {
+        "foodId": "potato",
+        "grams": 180
+      },
+      {
+        "foodId": "carrot",
+        "grams": 60
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "chicken_003",
+    "name": "辣椒炒鸡",
+    "category": "chicken",
+    "cookTime": 18,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "chicken-thigh",
+        "grams": 160
+      },
+      {
+        "foodId": "pepper",
+        "grams": 140
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "chicken_004",
+    "name": "青椒鸡丁",
+    "category": "chicken",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "chicken-breast",
+        "grams": 150
+      },
+      {
+        "foodId": "pepper",
+        "grams": 150
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "chicken_005",
+    "name": "宫保鸡丁",
+    "category": "chicken",
+    "cookTime": 20,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "chicken-breast",
+        "grams": 150
+      },
+      {
+        "foodId": "carrot",
+        "grams": 70
+      },
+      {
+        "foodId": "cucumber",
+        "grams": 70
+      },
+      {
+        "foodId": "peanut",
+        "grams": 15
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "chicken_006",
+    "name": "番茄鸡肉",
+    "category": "chicken",
+    "cookTime": 20,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "chicken-thigh",
+        "grams": 150
+      },
+      {
+        "foodId": "tomato",
+        "grams": 200
+      },
+      {
+        "foodId": "onion",
+        "grams": 50
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "chicken_007",
+    "name": "咖喱鸡",
+    "category": "chicken",
+    "cookTime": 30,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "chicken-thigh",
+        "grams": 150
+      },
+      {
+        "foodId": "potato",
+        "grams": 150
+      },
+      {
+        "foodId": "carrot",
+        "grams": 80
+      },
+      {
+        "foodId": "onion",
+        "grams": 60
+      }
+    ]
+  },
+  {
+    "id": "chicken_008",
+    "name": "洋葱鸡腿肉",
+    "category": "chicken",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "chicken-thigh",
+        "grams": 160
+      },
+      {
+        "foodId": "onion",
+        "grams": 160
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "chicken_009",
+    "name": "香菇鸡胸",
+    "category": "chicken",
+    "cookTime": 16,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "chicken-breast",
+        "grams": 150
+      },
+      {
+        "foodId": "mushroom",
+        "grams": 130
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "chicken_010",
+    "name": "西兰花鸡胸",
+    "category": "chicken",
+    "cookTime": 16,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "chicken-breast",
+        "grams": 150
+      },
+      {
+        "foodId": "broccoli",
+        "grams": 180
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "chicken_011",
+    "name": "黑椒鸡腿",
+    "category": "chicken",
+    "cookTime": 16,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "chicken-thigh",
+        "grams": 160
+      },
+      {
+        "foodId": "onion",
+        "grams": 100
+      },
+      {
+        "foodId": "pepper",
+        "grams": 80
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "chicken_012",
+    "name": "黄焖鸡",
+    "category": "chicken",
+    "cookTime": 30,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "chicken-thigh",
+        "grams": 160
+      },
+      {
+        "foodId": "mushroom",
+        "grams": 100
+      },
+      {
+        "foodId": "pepper",
+        "grams": 80
+      },
+      {
+        "foodId": "potato",
+        "grams": 100
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "chicken_013",
+    "name": "白菜鸡肉煲",
+    "category": "chicken",
+    "cookTime": 25,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "chicken-thigh",
+        "grams": 150
+      },
+      {
+        "foodId": "cabbage",
+        "grams": 220
+      },
+      {
+        "foodId": "mushroom",
+        "grams": 60
+      }
+    ]
+  },
+  {
+    "id": "egg_001",
+    "name": "番茄炒蛋",
+    "category": "egg",
+    "cookTime": 10,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 100
+      },
+      {
+        "foodId": "tomato",
+        "grams": 200
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "egg_002",
+    "name": "青椒炒蛋",
+    "category": "egg",
+    "cookTime": 10,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 100
+      },
+      {
+        "foodId": "pepper",
+        "grams": 150
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "egg_003",
+    "name": "韭菜炒蛋",
+    "category": "egg",
+    "cookTime": 10,
+    "prep": false,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 100
+      },
+      {
+        "foodId": "chives",
+        "grams": 130
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "egg_004",
+    "name": "黄瓜炒蛋",
+    "category": "egg",
+    "cookTime": 10,
+    "prep": false,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 100
+      },
+      {
+        "foodId": "cucumber",
+        "grams": 180
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "egg_005",
+    "name": "木耳炒蛋",
+    "category": "egg",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 100
+      },
+      {
+        "foodId": "wood-ear-soaked",
+        "grams": 100
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "egg_006",
+    "name": "洋葱炒蛋",
+    "category": "egg",
+    "cookTime": 10,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 100
+      },
+      {
+        "foodId": "onion",
+        "grams": 160
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "egg_007",
+    "name": "虾仁炒蛋",
+    "category": "egg",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 100
+      },
+      {
+        "foodId": "shrimp",
+        "grams": 100
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "egg_008",
+    "name": "西葫芦炒蛋",
+    "category": "egg",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 100
+      },
+      {
+        "foodId": "zucchini",
+        "grams": 180
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "egg_009",
+    "name": "丝瓜炒蛋",
+    "category": "egg",
+    "cookTime": 12,
+    "prep": false,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 100
+      },
+      {
+        "foodId": "loofah",
+        "grams": 200
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "egg_010",
+    "name": "菠菜炒蛋",
+    "category": "egg",
+    "cookTime": 10,
+    "prep": false,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 100
+      },
+      {
+        "foodId": "spinach",
+        "grams": 160
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "egg_011",
+    "name": "蒸水蛋",
+    "category": "egg",
+    "cookTime": 15,
+    "prep": false,
+    "storageDays": 1,
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 100
+      }
+    ]
+  },
+  {
+    "id": "egg_012",
+    "name": "肉末蒸蛋",
+    "category": "egg",
+    "cookTime": 20,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "egg",
+        "grams": 100
+      },
+      {
+        "foodId": "ground-pork",
+        "grams": 70
+      }
+    ]
+  },
+  {
+    "id": "tofu_001",
+    "name": "家常豆腐",
+    "category": "tofu",
+    "cookTime": 18,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tofu",
+        "grams": 220
+      },
+      {
+        "foodId": "pepper",
+        "grams": 80
+      },
+      {
+        "foodId": "wood-ear-soaked",
+        "grams": 50
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "tofu_002",
+    "name": "番茄豆腐",
+    "category": "tofu",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tofu",
+        "grams": 220
+      },
+      {
+        "foodId": "tomato",
+        "grams": 200
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "tofu_003",
+    "name": "番茄豆腐鸡蛋",
+    "category": "tofu",
+    "cookTime": 16,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "tofu",
+        "grams": 160
+      },
+      {
+        "foodId": "egg",
+        "grams": 100
+      },
+      {
+        "foodId": "tomato",
+        "grams": 200
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "tofu_004",
+    "name": "低油麻婆豆腐",
+    "category": "tofu",
+    "cookTime": 18,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tofu",
+        "grams": 220
+      },
+      {
+        "foodId": "ground-pork",
+        "grams": 50
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "tofu_005",
+    "name": "香菇烧豆腐",
+    "category": "tofu",
+    "cookTime": 18,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tofu",
+        "grams": 220
+      },
+      {
+        "foodId": "mushroom",
+        "grams": 120
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "tofu_006",
+    "name": "青椒豆干",
+    "category": "tofu",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "dried-tofu",
+        "grams": 150
+      },
+      {
+        "foodId": "pepper",
+        "grams": 150
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "tofu_007",
+    "name": "芹菜豆干",
+    "category": "tofu",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "dried-tofu",
+        "grams": 150
+      },
+      {
+        "foodId": "celery",
+        "grams": 160
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "tofu_008",
+    "name": "白菜豆腐煲",
+    "category": "tofu",
+    "cookTime": 20,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tofu",
+        "grams": 200
+      },
+      {
+        "foodId": "cabbage",
+        "grams": 250
+      },
+      {
+        "foodId": "mushroom",
+        "grams": 60
+      }
+    ]
+  },
+  {
+    "id": "tofu_009",
+    "name": "菌菇豆腐煲",
+    "category": "tofu",
+    "cookTime": 22,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      {
+        "foodId": "tofu",
+        "grams": 200
+      },
+      {
+        "foodId": "mushroom",
+        "grams": 80
+      },
+      {
+        "foodId": "oyster-mushroom",
+        "grams": 100
+      },
+      {
+        "foodId": "bok-choy",
+        "grams": 100
+      }
+    ]
+  },
+  {
+    "id": "seafood_001",
+    "name": "番茄鱼片",
+    "category": "seafood",
+    "cookTime": 20,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "basa",
+        "grams": 160
+      },
+      {
+        "foodId": "tomato",
+        "grams": 200
+      },
+      {
+        "foodId": "bok-choy",
+        "grams": 100
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "seafood_002",
+    "name": "清蒸鱼",
+    "category": "seafood",
+    "cookTime": 18,
+    "prep": false,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "basa",
+        "grams": 180
+      },
+      {
+        "foodId": "ginger",
+        "grams": 8
+      },
+      {
+        "foodId": "spring-onion",
+        "grams": 10
+      }
+    ]
+  },
+  {
+    "id": "seafood_003",
+    "name": "香煎鱼排",
+    "category": "seafood",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "basa",
+        "grams": 180
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "seafood_004",
+    "name": "青椒鱼片",
+    "category": "seafood",
+    "cookTime": 16,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "basa",
+        "grams": 160
+      },
+      {
+        "foodId": "pepper",
+        "grams": 150
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "seafood_005",
+    "name": "虾仁西兰花",
+    "category": "seafood",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "shrimp",
+        "grams": 150
+      },
+      {
+        "foodId": "broccoli",
+        "grams": 180
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "seafood_006",
+    "name": "番茄虾仁",
+    "category": "seafood",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "shrimp",
+        "grams": 150
+      },
+      {
+        "foodId": "tomato",
+        "grams": 200
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "seafood_007",
+    "name": "冬瓜虾仁",
+    "category": "seafood",
+    "cookTime": 18,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "shrimp",
+        "grams": 120
+      },
+      {
+        "foodId": "winter-melon",
+        "grams": 250
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "seafood_008",
+    "name": "蒜蓉虾",
+    "category": "seafood",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "shrimp",
+        "grams": 160
+      },
+      {
+        "foodId": "garlic",
+        "grams": 12
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "seafood_009",
+    "name": "豆腐鱼汤",
+    "category": "seafood",
+    "cookTime": 25,
+    "prep": false,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "basa",
+        "grams": 140
+      },
+      {
+        "foodId": "tofu",
+        "grams": 150
+      },
+      {
+        "foodId": "ginger",
+        "grams": 8
+      }
+    ]
+  },
+  {
+    "id": "veg_001",
+    "name": "蒜蓉生菜",
+    "category": "vegetable",
+    "cookTime": 8,
+    "prep": false,
+    "storageDays": 1,
+    "ingredients": [
+      {
+        "foodId": "lettuce",
+        "grams": 220
+      },
+      {
+        "foodId": "garlic",
+        "grams": 8
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "veg_002",
+    "name": "清炒上海青",
+    "category": "vegetable",
+    "cookTime": 8,
+    "prep": false,
+    "storageDays": 1,
+    "ingredients": [
+      {
+        "foodId": "bok-choy",
+        "grams": 220
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "veg_003",
+    "name": "蒜蓉西兰花",
+    "category": "vegetable",
+    "cookTime": 10,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "broccoli",
+        "grams": 220
+      },
+      {
+        "foodId": "garlic",
+        "grams": 8
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "veg_004",
+    "name": "清炒白菜",
+    "category": "vegetable",
+    "cookTime": 10,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "cabbage",
+        "grams": 250
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "veg_005",
+    "name": "手撕包菜",
+    "category": "vegetable",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "round-cabbage",
+        "grams": 250
+      },
+      {
+        "foodId": "garlic",
+        "grams": 6
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "veg_006",
+    "name": "酸辣土豆丝",
+    "category": "vegetable",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "potato",
+        "grams": 220
+      },
+      {
+        "foodId": "pepper",
+        "grams": 50
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "veg_007",
+    "name": "青椒土豆丝",
+    "category": "vegetable",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "potato",
+        "grams": 220
+      },
+      {
+        "foodId": "pepper",
+        "grams": 100
+      },
+      {
+        "foodId": "oil",
+        "grams": 6
+      }
+    ]
+  },
+  {
+    "id": "veg_008",
+    "name": "低油干煸四季豆",
+    "category": "vegetable",
+    "cookTime": 18,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "green-beans",
+        "grams": 220
+      },
+      {
+        "foodId": "garlic",
+        "grams": 8
+      },
+      {
+        "foodId": "oil",
+        "grams": 7
+      }
+    ]
+  },
+  {
+    "id": "veg_009",
+    "name": "蚝油生菜",
+    "category": "vegetable",
+    "cookTime": 8,
+    "prep": false,
+    "storageDays": 1,
+    "ingredients": [
+      {
+        "foodId": "lettuce",
+        "grams": 220
+      },
+      {
+        "foodId": "oil",
+        "grams": 4
+      }
+    ]
+  },
+  {
+    "id": "veg_010",
+    "name": "香菇青菜",
+    "category": "vegetable",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "mushroom",
+        "grams": 100
+      },
+      {
+        "foodId": "bok-choy",
+        "grams": 180
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "veg_011",
+    "name": "番茄炒西葫芦",
+    "category": "vegetable",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "tomato",
+        "grams": 150
+      },
+      {
+        "foodId": "zucchini",
+        "grams": 180
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "veg_012",
+    "name": "清炒花菜",
+    "category": "vegetable",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "cauliflower",
+        "grams": 220
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "veg_013",
+    "name": "蒜蓉空心菜",
+    "category": "vegetable",
+    "cookTime": 8,
+    "prep": false,
+    "storageDays": 1,
+    "ingredients": [
+      {
+        "foodId": "water-spinach",
+        "grams": 220
+      },
+      {
+        "foodId": "garlic",
+        "grams": 8
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "veg_014",
+    "name": "木耳炒山药",
+    "category": "vegetable",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "yam",
+        "grams": 160
+      },
+      {
+        "foodId": "wood-ear-soaked",
+        "grams": 80
+      },
+      {
+        "foodId": "carrot",
+        "grams": 50
+      },
+      {
+        "foodId": "oil",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "id": "veg_015",
+    "name": "低油地三鲜",
+    "category": "vegetable",
+    "cookTime": 20,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      {
+        "foodId": "potato",
+        "grams": 120
+      },
+      {
+        "foodId": "eggplant",
+        "grams": 140
+      },
+      {
+        "foodId": "pepper",
+        "grams": 100
+      },
+      {
+        "foodId": "oil",
+        "grams": 8
+      }
+    ]
+  }
+]

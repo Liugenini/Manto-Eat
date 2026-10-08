@@ -1,0 +1,350 @@
+{
+  "meals": [
+    {
+      "id": "B01",
+      "name": "牛奶燕麦香蕉杯",
+      "ingredientsText": "燕麦40g、牛奶250ml、香蕉100g",
+      "cuisine": "西式",
+      "notes": "快手、低成本"
+    },
+    {
+      "id": "B02",
+      "name": "鸡蛋香蕉牛奶",
+      "ingredientsText": "鸡蛋2个、香蕉100g、牛奶250ml",
+      "cuisine": "混合",
+      "notes": "高蛋白、快手"
+    },
+    {
+      "id": "B03",
+      "name": "鸡蛋全麦吐司",
+      "ingredientsText": "鸡蛋2个、全麦吐司70g",
+      "cuisine": "西式",
+      "notes": "快手"
+    },
+    {
+      "id": "B04",
+      "name": "拿铁鸡蛋早餐",
+      "ingredientsText": "牛奶250ml、咖啡、鸡蛋2个",
+      "cuisine": "西式",
+      "notes": "液体早餐"
+    },
+    {
+      "id": "B05",
+      "name": "拿铁香蕉鸡蛋",
+      "ingredientsText": "牛奶250ml、咖啡、香蕉100g、鸡蛋1个",
+      "cuisine": "西式",
+      "notes": "液体早餐"
+    },
+    {
+      "id": "B06",
+      "name": "豆浆鸡蛋早餐",
+      "ingredientsText": "无糖豆浆300ml、鸡蛋2个",
+      "cuisine": "中式",
+      "notes": "低成本"
+    },
+    {
+      "id": "B07",
+      "name": "燕麦鸡蛋牛奶碗",
+      "ingredientsText": "燕麦40g、牛奶200ml、鸡蛋1个",
+      "cuisine": "混合",
+      "notes": "饱腹"
+    },
+    {
+      "id": "B08",
+      "name": "番茄鸡蛋吐司",
+      "ingredientsText": "番茄120g、鸡蛋2个、全麦吐司70g",
+      "cuisine": "混合",
+      "notes": "热早餐"
+    },
+    {
+      "id": "B09",
+      "name": "红薯鸡蛋牛奶",
+      "ingredientsText": "红薯180g、鸡蛋1个、牛奶250ml",
+      "cuisine": "中式",
+      "notes": "高饱腹"
+    },
+    {
+      "id": "B10",
+      "name": "玉米鸡蛋豆浆",
+      "ingredientsText": "玉米150g、鸡蛋1个、豆浆300ml",
+      "cuisine": "中式",
+      "notes": "低成本"
+    },
+    {
+      "id": "B11",
+      "name": "酸奶燕麦香蕉杯",
+      "ingredientsText": "无糖酸奶200g、燕麦35g、香蕉80g",
+      "cuisine": "西式",
+      "notes": "无烹饪"
+    },
+    {
+      "id": "B12",
+      "name": "土豆鸡蛋早餐碗",
+      "ingredientsText": "土豆200g、鸡蛋2个、番茄100g",
+      "cuisine": "西式",
+      "notes": "饱腹"
+    },
+    {
+      "id": "C01",
+      "name": "番茄土豆鸡腿饭",
+      "source": "食材：\r\n\r\n```text\r\n去皮鸡腿肉 150g\r\n番茄 150g\r\n土豆 120g\r\n大米 70g\r\n洋葱 30g\r\n```\r\n\r\n口味：\r\n\r\n```text\r\n番茄\r\n咸香\r\n```\r\n\r\n标签：\r\n\r\n```text\r\nmeal-prep\r\nbudget-friendly\r\nhigh-protein\r\n```\r\n\r\n做法：\r\n\r\n```text\r\n鸡腿切块腌制。\r\n番茄炒软出汁。\r\n加入鸡腿和土豆。\r\n加少量水焖熟。\r\n搭配米饭。\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C02",
+      "name": "黑椒鸡腿蔬菜饭",
+      "source": "食材：\r\n\r\n```text\r\n去皮鸡腿肉 160g\r\n大米 70g\r\n西兰花 120g\r\n胡萝卜 60g\r\n洋葱 40g\r\n```\r\n\r\n口味：\r\n\r\n```text\r\n黑椒\r\n咸香\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C03",
+      "name": "香菇鸡腿饭",
+      "source": "食材：\r\n\r\n```text\r\n鸡腿肉 150g\r\n香菇 100g\r\n青菜 120g\r\n大米 70g\r\n洋葱 30g\r\n```\r\n\r\n口味：\r\n\r\n```text\r\n香菇\r\n酱香\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C04",
+      "name": "咖喱鸡肉土豆饭",
+      "source": "食材：\r\n\r\n```text\r\n鸡腿肉 150g\r\n土豆 120g\r\n胡萝卜 80g\r\n洋葱 50g\r\n大米 70g\r\n低脂咖喱调味\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C05",
+      "name": "青椒鸡胸饭",
+      "source": "食材：\r\n\r\n```text\r\n鸡胸肉 150g\r\n青椒 120g\r\n洋葱 60g\r\n大米 70g\r\n```\r\n\r\n标签：\r\n\r\n```text\r\nhigh-protein\r\nlow-fat\r\nbudget-friendly\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C06",
+      "name": "香菇鸡胸西兰花饭",
+      "source": "食材：\r\n\r\n```text\r\n鸡胸肉 150g\r\n香菇 80g\r\n西兰花 120g\r\n大米 70g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C07",
+      "name": "蒜香鸡腿蔬菜饭",
+      "source": "食材：\r\n\r\n```text\r\n去皮鸡腿肉 160g\r\n西兰花 100g\r\n胡萝卜 80g\r\n大米 70g\r\n蒜\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C08",
+      "name": "白菜鸡肉焖饭",
+      "source": "食材：\r\n\r\n```text\r\n鸡腿肉 140g\r\n白菜 180g\r\n香菇 60g\r\n大米 75g\r\n```\r\n\r\n标签：\r\n\r\n```text\r\none-pot\r\nbudget-friendly\r\nmeal-prep\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C09",
+      "name": "番茄牛肉饭",
+      "source": "```text\r\n瘦牛肉 130g\r\n番茄 180g\r\n洋葱 50g\r\n大米 70g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C10",
+      "name": "西兰花牛肉饭",
+      "source": "```text\r\n瘦牛肉 130g\r\n西兰花 150g\r\n胡萝卜 50g\r\n大米 70g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C11",
+      "name": "青椒牛肉饭",
+      "source": "```text\r\n瘦牛肉 130g\r\n青椒 150g\r\n洋葱 50g\r\n大米 70g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C12",
+      "name": "洋葱黑椒牛肉饭",
+      "source": "```text\r\n瘦牛肉 130g\r\n洋葱 120g\r\n青椒 80g\r\n大米 70g\r\n```\r\n\r\n标签：\r\n\r\n```text\r\nhigh-protein\r\nhigher-budget\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C13",
+      "name": "青椒猪里脊饭",
+      "source": "```text\r\n猪里脊 150g\r\n青椒 130g\r\n洋葱 50g\r\n大米 70g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C14",
+      "name": "香菇猪里脊饭",
+      "source": "```text\r\n猪里脊 150g\r\n香菇 100g\r\n青菜 120g\r\n大米 70g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C15",
+      "name": "白菜瘦肉饭",
+      "source": "```text\r\n瘦猪肉 140g\r\n白菜 200g\r\n胡萝卜 50g\r\n大米 70g\r\n```\r\n\r\n标签：\r\n\r\n```text\r\nbudget-friendly\r\nmeal-prep\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C16",
+      "name": "番茄豆腐鸡蛋饭",
+      "source": "```text\r\n鸡蛋 2个\r\n北豆腐 150g\r\n番茄 180g\r\n大米 65g\r\n```\r\n\r\n标签：\r\n\r\n```text\r\nvery-budget-friendly\r\nvegetarian\r\nhigh-protein\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C17",
+      "name": "青椒豆腐鸡蛋饭",
+      "source": "```text\r\n鸡蛋 2个\r\n豆腐 150g\r\n青椒 120g\r\n大米 65g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C18",
+      "name": "香菇豆腐鸡蛋饭",
+      "source": "```text\r\n鸡蛋 2个\r\n豆腐 150g\r\n香菇 100g\r\n青菜 100g\r\n大米 65g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C19",
+      "name": "家常烧豆腐饭",
+      "source": "```text\r\n豆腐 220g\r\n青椒 80g\r\n胡萝卜 50g\r\n香菇 60g\r\n大米 70g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C20",
+      "name": "低油麻婆豆腐饭",
+      "source": "```text\r\n豆腐 220g\r\n瘦猪肉末 50g\r\n大米 70g\r\n葱姜蒜\r\n低油调味\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C21",
+      "name": "番茄炒蛋饭",
+      "source": "```text\r\n鸡蛋 3个\r\n番茄 220g\r\n大米 70g\r\n```\r\n\r\n标签：\r\n\r\n```text\r\nvery-budget-friendly\r\neasy\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C22",
+      "name": "番茄鱼片饭",
+      "source": "```text\r\n巴沙鱼 / 龙利鱼 160g\r\n番茄 180g\r\n青菜 100g\r\n大米 70g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C23",
+      "name": "清蒸鱼蔬菜饭",
+      "source": "```text\r\n白肉鱼 160g\r\n西兰花 120g\r\n胡萝卜 60g\r\n大米 70g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C24",
+      "name": "西兰花虾仁饭",
+      "source": "```text\r\n虾仁 150g\r\n西兰花 150g\r\n胡萝卜 50g\r\n大米 70g\r\n```\r\n\r\n标签：\r\n\r\n```text\r\nhigh-protein\r\nhigher-budget\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "C25",
+      "name": "虾仁炒蛋饭",
+      "source": "```text\r\n虾仁 100g\r\n鸡蛋 2个\r\n青菜 120g\r\n大米 70g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "N01",
+      "name": "番茄鸡蛋面",
+      "source": "```text\r\n面条 90g\r\n鸡蛋 2个\r\n番茄 200g\r\n青菜 100g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "N02",
+      "name": "鸡肉蔬菜拌面",
+      "source": "```text\r\n面条 90g\r\n鸡胸肉 140g\r\n黄瓜 100g\r\n胡萝卜 60g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "N03",
+      "name": "番茄牛肉面",
+      "source": "```text\r\n面条 90g\r\n瘦牛肉 120g\r\n番茄 180g\r\n青菜 100g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "N04",
+      "name": "香菇鸡肉汤面",
+      "source": "```text\r\n面条 90g\r\n鸡腿肉 130g\r\n香菇 80g\r\n青菜 120g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "W01",
+      "name": "黑椒鸡肉意面",
+      "source": "```text\r\n鸡胸肉 150g\r\n意大利面 80g\r\n洋葱 60g\r\n青椒 80g\r\n番茄 100g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "W02",
+      "name": "番茄鸡肉意面",
+      "source": "```text\r\n鸡胸肉 150g\r\n意大利面 80g\r\n番茄 200g\r\n洋葱 50g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "W03",
+      "name": "鸡腿土豆蔬菜碗",
+      "source": "```text\r\n去皮鸡腿肉 160g\r\n土豆 200g\r\n西兰花 120g\r\n胡萝卜 60g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "W04",
+      "name": "牛肉土豆蔬菜碗",
+      "source": "```text\r\n瘦牛肉 130g\r\n土豆 200g\r\n西兰花 120g\r\n洋葱 50g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "W05",
+      "name": "鸡肉玉米饭碗",
+      "source": "```text\r\n鸡胸肉 150g\r\n玉米 120g\r\n大米 60g\r\n番茄 100g\r\n黄瓜 100g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "O01",
+      "name": "香菇鸡肉焖饭",
+      "source": "```text\r\n鸡腿肉 150g\r\n大米 75g\r\n香菇 100g\r\n胡萝卜 80g\r\n青菜 80g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "O02",
+      "name": "土豆鸡肉焖饭",
+      "source": "```text\r\n鸡腿肉 150g\r\n大米 75g\r\n土豆 150g\r\n胡萝卜 60g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "O03",
+      "name": "番茄鸡蛋焖饭",
+      "source": "```text\r\n鸡蛋 2个\r\n番茄 180g\r\n大米 75g\r\n香菇 60g\r\n青菜 100g\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "O04",
+      "name": "牛肉胡萝卜焖饭",
+      "source": "```text\r\n牛肉 120g\r\n大米 75g\r\n胡萝卜 100g\r\n洋葱 80g\r\n```\r\n\r\n---"
+    }
+  ],
+  "templates": [
+    {
+      "id": "T01",
+      "name": "中式标准便当",
+      "source": "```text\r\nProtein 120–180g\r\n+\r\nVegetable A 100–150g\r\n+\r\nVegetable B 50–100g\r\n+\r\nRice 60–80g\r\n```\r\n\r\n适用：\r\n\r\n```text\r\nlunch\r\ndinner\r\n```\r\n\r\n蛋白质可选：\r\n\r\n```text\r\n鸡胸\r\n鸡腿\r\n牛肉\r\n猪里脊\r\n鱼\r\n虾\r\n豆腐\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "T02",
+      "name": "番茄焖菜饭",
+      "source": "```text\r\nProtein\r\n+\r\nTomato\r\n+\r\nSecondary Vegetable\r\n+\r\nRice\r\n```\r\n\r\n示例：\r\n\r\n```text\r\n番茄鸡腿饭\r\n番茄牛肉饭\r\n番茄鱼片饭\r\n番茄豆腐饭\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "T03",
+      "name": "黑椒肉类饭",
+      "source": "```text\r\nProtein\r\n+\r\nOnion\r\n+\r\nGreen Pepper\r\n+\r\nRice\r\n+\r\nBlack Pepper\r\n```\r\n\r\n适合：\r\n\r\n```text\r\n鸡肉\r\n牛肉\r\n猪里脊\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "T04",
+      "name": "菌菇肉类饭",
+      "source": "```text\r\nProtein\r\n+\r\nMushroom\r\n+\r\nGreen Vegetable\r\n+\r\nRice\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "T05",
+      "name": "咖喱饭",
+      "source": "```text\r\nProtein\r\n+\r\nPotato\r\n+\r\nCarrot\r\n+\r\nOnion\r\n+\r\nRice\r\n+\r\nCurry\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "T06",
+      "name": "豆腐鸡蛋饭",
+      "source": "```text\r\nTofu\r\n+\r\nEgg\r\n+\r\nVegetable\r\n+\r\nRice\r\n```\r\n\r\n低预算方案优先。\r\n\r\n---"
+    },
+    {
+      "id": "T07",
+      "name": "一锅焖饭",
+      "source": "```text\r\nProtein\r\n+\r\nRice\r\n+\r\nVegetable A\r\n+\r\nVegetable B\r\n```\r\n\r\n要求：\r\n\r\n```text\r\nall ingredients suitable for one-pot cooking\r\n```\r\n\r\n系统标签：\r\n\r\n```text\r\nlow-effort\r\nmeal-prep\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "T08",
+      "name": "健康汤面",
+      "source": "```text\r\nNoodles\r\n+\r\nProtein\r\n+\r\nLeafy Vegetable\r\n+\r\nOptional Tomato / Mushroom\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "T09",
+      "name": "拌面",
+      "source": "```text\r\nNoodles\r\n+\r\nProtein\r\n+\r\nCrunchy Vegetable\r\n+\r\nLow-calorie Sauce\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "T10",
+      "name": "西式意面",
+      "source": "```text\r\nPasta\r\n+\r\nProtein\r\n+\r\nTomato / Mushroom\r\n+\r\nVegetable\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "T11",
+      "name": "土豆蛋白质碗",
+      "source": "```text\r\nPotato\r\n+\r\nProtein\r\n+\r\nVegetable A\r\n+\r\nVegetable B\r\n```\r\n\r\n可以不使用米饭。\r\n\r\n---"
+    },
+    {
+      "id": "T12",
+      "name": "早餐液体组合",
+      "source": "```text\r\nLiquid\r\n+\r\nProtein\r\n+\r\nOptional Carb / Fruit\r\n```\r\n\r\nLiquid：\r\n\r\n```text\r\n拿铁\r\n牛奶\r\n豆浆\r\n咖啡\r\n```\r\n\r\nProtein：\r\n\r\n```text\r\n鸡蛋\r\n牛奶\r\n无糖酸奶\r\n```\r\n\r\nCarb / Fruit：\r\n\r\n```text\r\n香蕉\r\n燕麦\r\n全麦面包\r\n红薯\r\n玉米\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "T13",
+      "name": "早餐燕麦碗",
+      "source": "```text\r\nOats\r\n+\r\nMilk / Yogurt\r\n+\r\nFruit\r\n+\r\nOptional Egg\r\n```\r\n\r\n---"
+    },
+    {
+      "id": "T14",
+      "name": "中式简易早餐",
+      "source": "```text\r\nEgg\r\n+\r\nWhole-food Carb\r\n+\r\nSoy Milk / Milk\r\n```\r\n\r\nWhole-food Carb：\r\n\r\n```text\r\n红薯\r\n玉米\r\n燕麦\r\n```\r\n\r\n---"
+    }
+  ]
+}

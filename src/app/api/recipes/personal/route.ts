@@ -1,0 +1,7 @@
+import { authenticatedClient } from '@/lib/server-auth';
+import { calculateRecipe } from '@/lib/recipe-calculator';
+import { emptyState, migrateState } from '@/lib/user-storage';
+export async function GET(request:Request){try{const {client}=await authenticatedClient(request);const {data,error}=await client.from('user_recipes').select('id,recipe');if(error)throw error;return Response.json(data);}catch(e){return Response.json({error:e instanceof Error?e.message:'无法读取'},{status:401});}}
+async function write(request:Request,remove:boolean){try{const {client,user}=await authenticatedClient(request);const body=await request.json();if(!remove)calculateRecipe(body.recipe);const {data,error}=await client.from('user_states').select('state,revision').eq('user_id',user.id).maybeSingle();if(error)throw error;const state=data?migrateState(data.state):emptyState();const id=remove?body.id:body.recipe.id;state.personalRecipes=state.personalRecipes.filter(r=>r.id!==id);if(!remove)state.personalRecipes.push(body.recipe);const result=await client.rpc('save_user_state',{payload:state,expected_revision:body.revision});if(result.error)throw result.error;return Response.json(result.data,{status:result.data.conflict?409:200});}catch(e){return Response.json({error:e instanceof Error?e.message:'保存失败'},{status:400});}}
+export const POST=(r:Request)=>write(r,false);
+export const DELETE=(r:Request)=>write(r,true);
