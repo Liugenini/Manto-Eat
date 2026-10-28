@@ -49,4 +49,17 @@ export function calculateNutritionCoverage(actual:Nutrition,target:Nutrition):Nu
  return {calories:target.calories?actual.calories/target.calories*100:0,protein:target.protein?actual.protein/target.protein*100:0,carbs:target.carbs?actual.carbs/target.carbs*100:0,fat:target.fat?actual.fat/target.fat*100:0};
 }
 
+export function nutritionMinimumCoverage(profile:Profile,statuses:MealStatuses):Nutrition {
+ const planned=(['breakfast','lunch','dinner'] as const).filter(type=>statuses[type]==='planned'),hasMain=planned.some(type=>type!=='breakfast');
+ if(!hasMain)return {calories:65,protein:40,carbs:45,fat:45};
+ if(profile.goal==='fat_loss')return {calories:78,protein:60,carbs:55,fat:60};
+ if(profile.goal==='muscle_gain')return {calories:70,protein:70,carbs:55,fat:60};
+ return {calories:72,protein:75,carbs:55,fat:60};
+}
+export function assessNutritionCoverage(profile:Profile,statuses:MealStatuses,coverage:Nutrition){
+ const minimum=nutritionMinimumCoverage(profile,statuses),labels:Record<keyof Nutrition,string>={calories:'热量',protein:'蛋白质',carbs:'碳水',fat:'脂肪'},issues:string[]=[];
+ for(const key of Object.keys(minimum) as (keyof Nutrition)[])if(coverage[key]+.01<minimum[key])issues.push(`${labels[key]}覆盖 ${Math.round(coverage[key])}%，低于当前${profile.goal==='fat_loss'?'减脂':profile.goal==='muscle_gain'?'增肌':'维持'}模式保底 ${minimum[key]}%`);
+ return {passed:issues.length===0,minimum,issues};
+}
+
 function requiredFood(id:string){const food=foodById[id];if(!food)throw new Error(`未收录食材：${id}`);return food;}

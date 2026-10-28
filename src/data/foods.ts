@@ -90,7 +90,7 @@ const rows: Row[] = [
  ["oyster-sauce","蚝油","other",8,500,100,2,22,0.1,"瓶（500g）",5,["贝类","大豆","小麦"]],
  ["bean-paste","豆瓣酱","other",8,200,110,6,14,4,"瓶（200g）",8,["大豆","小麦","辣"]],
  ["sugar","白糖","other",5,500,400,0,100,0,"500g",3,[]],
- ["whole-milk","纯牛奶","drink",10,1000,61,3.2,4.8,3.3,"盒（1L）",250,["牛奶","乳制品"]],
+ ["whole-milk","全脂纯牛奶","drink",10,1000,61,3.2,4.8,3.3,"盒（1L）",250,["纯牛奶","牛奶","乳制品"]],
 ];
 export const foods: Food[] = rows.map(([id,name,category,referencePrice,unitGrams,calories,protein,carbs,fat,unit='500g',defaultPortion=100,aliases=[]]) => ({nutritionBasis:category==='drink'&&id!=='coffee'||unit.includes('ml')?'ml':'g',id,name,category,referencePrice,unitGrams,calories,protein,carbs,fat,unit,defaultPortion,aliases,minPrice:Math.round(referencePrice*0.65*100)/100,maxPrice:Math.round(referencePrice*1.5*100)/100}));
 export const foodById = Object.fromEntries(foods.map(food=>[food.id,food])) as Record<string,Food>;
