@@ -1,12 +1,15 @@
 node_modules/
 .pnpm-store/
 .next/
+.open-next/
+.wrangler/
 out/
 .vercel/
 .turbo/
 coverage/
 .env*
 !.env.example
+.dev.vars*
 *.pem
 *.key
 *.p12
