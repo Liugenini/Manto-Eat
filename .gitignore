@@ -2,8 +2,15 @@ node_modules/
 .pnpm-store/
 .next/
 out/
+.vercel/
+.turbo/
+coverage/
 .env*
 !.env.example
+*.pem
+*.key
+*.p12
+*.pfx
 *.tsbuildinfo
 *.log
 artifacts/implementation-scripts/

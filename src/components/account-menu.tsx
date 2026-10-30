@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import type { SupabaseClient } from '@supabase/supabase-js';
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 
 function maskedEmail(email:string){const [name,domain]=email.split('@');if(!domain)return email;return `${name.slice(0,2)}${name.length>2?'***':''}@${domain}`;}
 
@@ -10,7 +11,7 @@ export default function AccountMenu({client,email,status,mobile=false,active=fal
  async function signOut(){const result=await client?.auth.signOut({scope:'local'});if(result?.error)return;setOpen(false);}
  return <div className={`account-entry ${mobile?'mobile-account':''} ${active?'active':''}`} ref={root}>
   <button className="account-trigger" aria-label={email?'打开账户菜单':'登录或打开个人档案'} aria-haspopup="menu" aria-expanded={open} onClick={()=>setOpen(v=>!v)}>
-   <span className="account-avatar" aria-hidden="true">{initial}</span>{!mobile&&<span className="account-copy"><strong>{email?maskedEmail(email):'登录 / 注册'}</strong><small>{email?'查看个人档案':'登录后可云端同步'}</small></span>}<span className="account-chevron" aria-hidden="true">⌃</span>
+   <Avatar className="account-avatar" size="lg"><AvatarImage src="/user.svg" alt=""/><AvatarFallback>{initial}</AvatarFallback></Avatar>{!mobile&&<span className="account-copy"><strong>{email?maskedEmail(email):'登录 / 注册'}</strong><small>{email?'查看个人档案':'登录后可云端同步'}</small></span>}<span className="account-chevron" aria-hidden="true">⌃</span>
   </button>
   {open&&<div className="account-popover" role="menu">
    <div className="account-status"><strong>{email?maskedEmail(email):'当前为游客'}</strong><span>{status}</span></div>
