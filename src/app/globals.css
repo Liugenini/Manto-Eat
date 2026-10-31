@@ -174,7 +174,8 @@ body { font-family: var(--font-body); font-size: 15px; }
 .account-trigger { border-color: var(--border); background: var(--card); color: var(--foreground); }
 .account-trigger:hover { background: var(--muted); }
 .account-avatar { width: 39px; height: 39px; background: #e3e7e8; color: var(--muted-foreground); }
-.account-avatar [data-slot="avatar-image"] { padding: 7px; object-fit: contain; }
+.account-avatar [data-slot="avatar-fallback"] { background: transparent; }
+.account-avatar-icon { width: 25px; height: 25px; fill: currentColor; }
 .account-popover { border-color: var(--border); background: var(--card); box-shadow: 0 14px 38px rgba(36,39,41,.14); }
 
 @media (max-width: 760px) {
@@ -186,4 +187,318 @@ body { font-family: var(--font-body); font-size: 15px; }
   .price-sticky-action .button { width: 100%; }
   .result-tabs { overflow-x: auto; flex-wrap: nowrap !important; }
   .result-tabs button { flex: 0 0 auto; }
+}
+
+/* Unified navigation and overlay surfaces */
+.sidebar-section-label {
+  margin: 0 14px 10px;
+  color: var(--muted-foreground);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .08em;
+}
+
+.sidebar .nav-item {
+  min-height: 42px;
+  border-radius: 9px;
+}
+
+.sidebar .nav-item.active {
+  background: var(--sidebar-accent);
+  color: var(--sidebar-accent-foreground);
+}
+
+.sidebar .nav-item.active::before {
+  background: var(--sidebar-primary);
+}
+
+.account-trigger {
+  min-height: 58px;
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(36, 39, 41, .03);
+}
+
+.account-chevron {
+  width: 16px;
+  height: 16px;
+  transition: transform .18s ease;
+}
+
+.account-trigger[aria-expanded="true"] .account-chevron { transform: rotate(180deg); }
+
+.account-popover[data-slot="dropdown-menu-content"] {
+  position: relative;
+  inset: auto;
+  width: 230px;
+  padding: 7px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--popover);
+  color: var(--popover-foreground);
+  box-shadow: 0 14px 36px rgba(36, 39, 41, .14), 0 2px 8px rgba(36, 39, 41, .06);
+}
+
+.account-popover [data-slot="dropdown-menu-item"] {
+  min-height: 38px;
+  gap: 9px;
+  padding: 8px 9px;
+  font-size: 13px;
+}
+
+.account-popover .account-status {
+  margin: 0;
+  padding: 8px 9px 10px;
+  border: 0;
+}
+
+.account-popover .account-status strong { color: var(--foreground); font-size: 12px; }
+.account-popover .account-status span { color: var(--muted-foreground); font-size: 10px; }
+.account-popover .menu-arrow { margin-left: auto; color: var(--muted-foreground); }
+
+[data-slot="dialog-overlay"] {
+  background: rgba(36, 39, 41, .38);
+  backdrop-filter: blur(5px);
+}
+
+.app-dialog[data-slot="dialog-content"] {
+  width: min(540px, calc(100vw - 32px));
+  max-width: 540px;
+  max-height: min(88vh, 820px);
+  gap: 20px;
+  overflow-y: auto;
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--card);
+  color: var(--card-foreground);
+  box-shadow: 0 26px 70px rgba(36, 39, 41, .2), 0 4px 16px rgba(36, 39, 41, .08);
+}
+
+.app-dialog [data-slot="dialog-close"] { top: 16px; right: 16px; }
+.app-dialog [data-slot="dialog-header"] { gap: 7px; padding-right: 38px; }
+.app-dialog [data-slot="dialog-title"] {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -.015em;
+}
+.app-dialog [data-slot="dialog-description"] {
+  max-width: 48ch;
+  color: var(--muted-foreground);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.app-dialog [data-slot="dialog-footer"] { margin-top: 4px; }
+
+.account-dialog[data-slot="dialog-content"] {
+  width: min(430px, calc(100vw - 32px));
+  max-width: 430px;
+  gap: 22px;
+  padding: 32px;
+}
+
+.account-login-brand {
+  display: grid;
+  width: 92px;
+  height: 76px;
+  margin: 0 auto -2px;
+  place-items: center;
+}
+
+.account-login-brand img { width: 84px; height: auto; object-fit: contain; }
+.account-dialog-header { align-items: center; padding-right: 0 !important; text-align: center; }
+.account-dialog-header [data-slot="dialog-description"] { text-align: center; }
+.account-login-form, .account-signed-in { display: flex; flex-direction: column; gap: 16px; }
+.account-login-form [data-slot="input"] { height: 46px; }
+.account-login-form [data-slot="button"] { min-height: 44px; }
+.account-success { color: var(--accent-foreground); font-size: 13px; line-height: 1.55; }
+.account-dialog-footnote {
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  color: var(--muted-foreground);
+  font-size: 12px;
+  line-height: 1.65;
+  text-align: center;
+}
+.dialog-notice {
+  padding: 13px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--muted);
+  color: var(--muted-foreground);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.editor-modal[data-slot="dialog-content"] { width: min(880px, calc(100vw - 32px)); max-width: 880px; }
+.purchase-editor[data-slot="dialog-content"] { width: min(600px, calc(100vw - 32px)); max-width: 600px; }
+.purchase-editor form { display: flex; flex-direction: column; gap: 16px; }
+.purchase-editor form .form-grid { margin: 0; }
+.recipe-dialog ol { margin: 0; padding-left: 20px; color: var(--muted-foreground); }
+.recipe-dialog li { margin: 10px 0; line-height: 1.75; }
+.recipe-dialog > p { color: var(--muted-foreground); font-size: 13px; line-height: 1.7; }
+.conflict-comparison { display: grid; gap: 9px; padding: 15px; border-radius: 10px; background: var(--muted); }
+.conflict-comparison p { color: var(--muted-foreground); font-size: 13px; }
+
+/* Personal profile: refresh settings without changing the result-page cards. */
+.app-shell[data-page="settings"] .form-section {
+  border-color: var(--border);
+  background: var(--card);
+  color: var(--card-foreground);
+  box-shadow: 0 1px 2px rgba(36, 39, 41, .03), 0 10px 28px rgba(36, 39, 41, .04);
+}
+.app-shell[data-page="settings"] .form-section h2 {
+  margin-bottom: 20px;
+  color: var(--foreground);
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -.01em;
+}
+.app-shell[data-page="settings"] .form-section h3 {
+  margin: 24px 0 12px;
+  color: var(--foreground);
+  font-size: 14px;
+  font-weight: 650;
+}
+.app-shell[data-page="settings"] label { color: var(--foreground); }
+.app-shell[data-page="settings"] input:where(:not([data-slot])),
+.app-shell[data-page="settings"] select,
+.app-shell[data-page="settings"] textarea:where(:not([data-slot])) {
+  border-color: var(--input);
+  background: var(--card);
+  color: var(--foreground);
+}
+.app-shell[data-page="settings"] input[type="checkbox"] { accent-color: var(--primary); }
+
+.app-shell[data-page="settings"] .energy-flow {
+  gap: 12px;
+  padding: 0;
+  background: transparent;
+}
+.app-shell[data-page="settings"] .energy-flow > span {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--muted);
+  color: var(--muted-foreground);
+  line-height: 1.45;
+}
+.app-shell[data-page="settings"] .energy-flow strong {
+  margin-top: 9px;
+  color: var(--foreground);
+  font-size: clamp(18px, 2vw, 24px);
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -.015em;
+  font-variant-numeric: tabular-nums;
+}
+.app-shell[data-page="settings"] .macro-flow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.app-shell[data-page="settings"] .meal-status-card,
+.app-shell[data-page="settings"] .protein-option {
+  border-color: var(--border);
+  background: var(--muted);
+  color: var(--foreground);
+}
+.app-shell[data-page="settings"] .meal-status-card { padding: 16px; border-radius: 12px; }
+.app-shell[data-page="settings"] .protein-option { padding: 13px; border-radius: 10px; }
+.app-shell[data-page="settings"] .protein-option.selected {
+  border-color: color-mix(in srgb, var(--primary) 55%, var(--border));
+  background: var(--accent);
+  box-shadow: inset 3px 0 0 var(--primary);
+}
+.app-shell[data-page="settings"] .protein-option .priority { color: var(--accent-foreground); }
+
+.app-shell[data-page="settings"] .prep-mode-grid button:where(:not([data-slot])) {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--foreground);
+  box-shadow: 0 1px 2px rgba(36, 39, 41, .03);
+}
+.app-shell[data-page="settings"] .prep-mode-grid button:where(:not([data-slot])).selected {
+  border-color: var(--primary);
+  background: var(--accent);
+  box-shadow: inset 3px 0 0 var(--primary);
+}
+.app-shell[data-page="settings"] .prep-mode-grid span { color: var(--muted-foreground); }
+.app-shell[data-page="settings"] .prep-mode-grid small { color: var(--accent-foreground); }
+
+.app-shell[data-page="settings"] .advanced-settings > summary {
+  color: var(--foreground);
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+}
+.app-shell[data-page="settings"] .advanced-settings[open] > summary { color: var(--accent-foreground); }
+.app-shell[data-page="settings"] .advanced-settings > section + section { border-color: var(--border); }
+.app-shell[data-page="settings"] .chip.selected {
+  border-color: var(--primary);
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+.app-shell[data-page="settings"] .notice {
+  border-color: color-mix(in srgb, var(--primary) 30%, var(--border));
+  background: color-mix(in srgb, var(--accent) 65%, var(--card));
+  color: var(--accent-foreground);
+}
+.app-shell[data-page="settings"] .mode-required { color: var(--destructive) !important; }
+.app-shell[data-page="settings"] .exclusion-ok {
+  border: 1px solid var(--border);
+  background: var(--muted);
+  color: var(--foreground) !important;
+}
+.app-shell[data-page="settings"] .profile-save-actions {
+  bottom: 14px;
+  margin-top: 6px;
+  padding: 18px 0 14px;
+  background: linear-gradient(transparent, var(--background) 30%);
+}
+
+@media (max-width: 640px) {
+  .sidebar-section-label { display: none; }
+  .mobile-nav {
+    gap: 4px;
+    padding: 8px 10px max(8px, env(safe-area-inset-bottom));
+    border-color: var(--border);
+    background: color-mix(in srgb, var(--card) 94%, transparent);
+    box-shadow: 0 -8px 24px rgba(36, 39, 41, .06);
+  }
+  .mobile-nav button:where(:not([data-slot])) {
+    min-width: 0;
+    flex: 1;
+    gap: 4px;
+    padding: 7px 3px;
+    border-radius: 9px;
+    color: var(--muted-foreground);
+    font-size: 9px;
+  }
+  .mobile-nav button:where(:not([data-slot])) svg { width: 19px; height: 19px; }
+  .mobile-nav button:where(:not([data-slot])).active {
+    background: var(--accent);
+    color: var(--accent-foreground);
+    font-weight: 600;
+  }
+  .mobile-account .account-popover[data-slot="dropdown-menu-content"] { width: min(250px, calc(100vw - 24px)); }
+  .app-dialog[data-slot="dialog-content"] {
+    width: calc(100vw - 24px);
+    max-height: calc(100dvh - 24px);
+    gap: 17px;
+    padding: 22px 20px;
+    border-radius: 14px;
+  }
+  .app-dialog [data-slot="dialog-title"] { font-size: 21px; }
+  .app-dialog [data-slot="dialog-description"] { font-size: 13px; }
+  .account-dialog[data-slot="dialog-content"] { width: calc(100vw - 24px); padding: 26px 20px 22px; }
+  .account-login-brand { width: 82px; height: 68px; }
+  .account-login-brand img { width: 74px; }
+  .editor-modal .ingredient-entry { grid-template-columns: 1fr 1fr; }
+  .app-shell[data-page="settings"] .energy-flow,
+  .app-shell[data-page="settings"] .macro-flow { grid-template-columns: 1fr; }
+  .app-shell[data-page="settings"] .energy-flow > span { padding: 15px; }
+  .app-shell[data-page="settings"] .protein-options { grid-template-columns: 1fr; }
 }

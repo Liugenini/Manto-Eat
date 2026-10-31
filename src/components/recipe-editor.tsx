@@ -1,10 +1,11 @@
 'use client';
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { foods } from '@/data/foods';
 import { matchCommonRecipes } from '@/lib/recipe-matcher';
 import type { CatalogDish } from '@/data/catalog';
 import { calculateRecipe, recommendationIssues } from '@/lib/recipe-calculator';
 import type { Calculation, CustomFood, PersonalRecipe, Category, PriceMap } from '@/lib/types';
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 
 const blank=():PersonalRecipe=>({id:`personal-${crypto.randomUUID()}`,name:'',servings:1,ingredients:[],customFoods:[],instructions:[],cookTime:15,equipment:['炒锅'],storage:'冷藏近期食用；其余当天冷冻，充分复热。',freezerFriendly:true,recommend:false,kind:'meat',cuisine:'中式家常',updatedAt:new Date().toISOString()});
 export default function RecipeEditor({initial,onSave,onClose,prices={}}:{prices?:PriceMap;initial?:PersonalRecipe;onSave:(r:PersonalRecipe)=>void;onClose:()=>void}){
@@ -13,7 +14,6 @@ export default function RecipeEditor({initial,onSave,onClose,prices={}}:{prices?
  const options=useMemo(()=>[...foods.map(f=>({id:f.id,name:f.name})),...recipe.customFoods],[recipe.customFoods]);
  const estimateCalories=(items:{foodId:string;grams:number}[])=>Math.round(items.reduce((sum,item)=>sum+(foods.find(food=>food.id===item.foodId)?.calories??0)*item.grams/100,0));
  const matches=useMemo(()=>matchCommonRecipes(recipe.name),[recipe.name]);
- useEffect(()=>{const close=(event:KeyboardEvent)=>{if(event.key==='Escape')onClose();};window.addEventListener('keydown',close);return()=>window.removeEventListener('keydown',close);},[onClose]);
  function patch(p:Partial<PersonalRecipe>){setRecipe(r=>({...r,...p}));setResult(null);}
  function addCustom(){
   if(!custom.name.trim()){setMessage('请填写新食材名称');return;}
@@ -24,7 +24,7 @@ export default function RecipeEditor({initial,onSave,onClose,prices={}}:{prices?
  async function calculate(){setBusy(true);try{const response=await fetch('/api/recipes/calculate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({recipe,prices})});const data=await response.json();if(!response.ok)throw Error(data.error);setResult(data);setMessage('后台估算完成');}catch(e){try{setResult(calculateRecipe(recipe,prices));setMessage(`后台暂不可用，显示本机估算：${e instanceof Error?e.message:''}`);}catch(e){setMessage((e as Error).message);}}finally{setBusy(false);}}
  function save(){if(!recipe.name.trim()){setMessage('请填写菜名');return;}try{if(recipe.recommend){const issues=recommendationIssues(recipe);if(issues.length){setMessage(issues.join('；'));return;}}onSave({...recipe,updatedAt:new Date().toISOString()});}catch(e){setMessage((e as Error).message);}}
  function useTemplate(template:CatalogDish){patch({name:template.name,ingredients:template.ingredients.map(i=>({foodId:i.foodId,min:i.grams,max:i.grams,unit:foods.find(f=>f.id===i.foodId)?.nutritionBasis==='ml'?'ml':'g',state:'raw'})),instructions:template.instructions,cookTime:template.cookTime,equipment:template.equipment,storage:template.storage,freezerFriendly:template.freezerFriendly,kind:template.kind==='vegetable'?'vegetable':'meat',cuisine:template.cuisine});setDetailed(false);setMessage(`已采用“${template.name}”的常见一人份，可直接计算或展开调整。`);}
- return <div className="modal-overlay" onClick={onClose}><section className="recipe-modal editor-modal" role="dialog" aria-modal="true" aria-label="录入个人菜谱" onClick={e=>e.stopPropagation()}><button className="modal-close" aria-label="关闭菜谱编辑" onClick={onClose}>×</button><h2>{initial?'编辑菜谱':'我的菜谱 · 营养计算器'}</h2><p>输入常见菜名即可采用标准一人份估算；需要时再调整详细用量。</p>
+ return <Dialog open onOpenChange={open=>{if(!open)onClose();}}><DialogContent className="app-dialog editor-modal"><DialogHeader><DialogTitle>{initial?'编辑菜谱':'我的菜谱 · 营养计算器'}</DialogTitle><DialogDescription>输入常见菜名即可采用标准一人份估算；需要时再调整详细用量。</DialogDescription></DialogHeader>
  <div className="form-grid"><label>菜名<input value={recipe.name} onChange={e=>patch({name:e.target.value})}/></label><label>制作份数<input type="number" min="1" max="100" value={recipe.servings} onChange={e=>patch({servings:Number(e.target.value)})}/></label></div>
  {matches.length>0&&<section className="quick-estimates"><strong>找到常见做法</strong>{matches.map(template=><button type="button" key={template.id} onClick={()=>useTemplate(template)}><span>{template.name} · 约 {estimateCalories(template.ingredients)} kcal/份</span><small>{template.ingredients.filter(i=>!['oil','salt','soy-sauce'].includes(i.foodId)).map(i=>`${foods.find(f=>f.id===i.foodId)?.name??i.foodId} ${Math.round(i.grams)}g`).join(' · ')}</small></button>)}</section>}
  {!matches.length&&recipe.name.trim()&&<p className="form-note">暂未匹配到常见菜。可换个常用名称，或展开详细用量手动录入。</p>}
@@ -34,5 +34,5 @@ export default function RecipeEditor({initial,onSave,onClose,prices={}}:{prices?
  <label>做法（每行一步）<textarea value={recipe.instructions.join('\n')} onChange={e=>patch({instructions:e.target.value.split('\n')})}/></label><label>保存与复热说明<textarea value={recipe.storage} onChange={e=>patch({storage:e.target.value})}/></label><div className="check-options"><label><input type="checkbox" checked={recipe.freezerFriendly} onChange={e=>patch({freezerFriendly:e.target.checked})}/>适合冷冻</label><label><input type="checkbox" checked={recipe.recommend} onChange={e=>patch({recommend:e.target.checked})}/>参与我的推荐（资料完整后启用）</label></div>
  <div className="editor-actions"><button className="button secondary" disabled={busy} onClick={calculate}>{busy?'计算中…':'计算营养'}</button><button className="button primary" onClick={save}>保存到个人菜库</button></div>{message&&<p role="status" className="notice">{message}</p>}
  {result&&<section className="calculation-result"><h3>{result.complete?'营养估算':'资料不完整 · 以下仅为已知部分'}</h3>{result.issues.map(i=><p key={i}>⚠ {i}</p>)}<div className="form-grid">{(['total','perServing'] as const).map(key=><div key={key}><h4>{key==='total'?'整道菜':'每份'}</h4>{([['calories','热量','kcal'],['protein','蛋白质','g'],['carbs','碳水','g'],['fat','脂肪','g']] as const).map(([k,label,unit])=><p key={k}>{label}：{result[key].min[k].toFixed(1)}{result[key].min[k]!==result[key].max[k]?`–${result[key].max[k].toFixed(1)}`:''} {unit}</p>)}</div>)}</div><p>每份中值食用成本：{result.consumedCost===null?'缺少价格，暂无法计算':`约 ¥${result.consumedCost.toFixed(2)}`} · 数据为参考估算</p></section>}
- </section></div>;
+ </DialogContent></Dialog>;
 }
