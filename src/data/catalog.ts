@@ -2,32 +2,46 @@ import seeds from './home-seeds.json';
 import templates from './meal-templates.json';
 import { foods, foodById } from './foods';
 import { recipes } from './recipes';
-import type { Dish, Recipe } from '@/lib/types';
+import type { Dish, DishKind, Ingredient, Recipe } from '@/lib/types';
+import { meatIds } from '@/lib/food-policy';
 
 export interface CatalogDish extends Dish { category:string; cookTime:number; equipment:string[]; cuisine:string; storage:string; freezerFriendly:boolean; flavors:string[] }
+export function classifyDishIngredients(ingredients:Ingredient[],category?:string,all:Record<string,typeof foodById[string]>=foodById):DishKind{
+ if(ingredients.some(item=>meatIds.has(item.foodId)||all[item.foodId]?.animalProtein))return 'meat';
+ if(category==='egg'||ingredients.some(item=>item.foodId==='egg'))return 'egg';
+ if(category==='tofu'||ingredients.some(item=>['tofu','silken-tofu','dried-tofu','soybeans'].includes(item.foodId)))return 'soy';
+ return 'vegetable';
+}
 export const homeDishes:CatalogDish[]=seeds.map(s=>{
  const ingredients=s.ingredients.map(i=>({...i}));
  const add=(foodId:string,grams:number)=>{if(!ingredients.some(i=>i.foodId===foodId))ingredients.push({foodId,grams});};
  add('salt',.8);
  if(!['vegetable','egg'].includes(s.category))add('soy-sauce',5);
  if(/黑椒/.test(s.name))add('black-pepper',1);
- if(/酸辣|鱼香|宫保/.test(s.name)){add('vinegar',8);add('sugar',3);add('chili',1);}
+ if(/酸辣|鱼香|宫保|醋溜/.test(s.name)){add('vinegar',8);add('sugar',3);if(!/醋溜/.test(s.name))add('chili',1);}
  if(/麻婆|回锅|鱼香/.test(s.name))add('bean-paste',8);
  if(/蚝油/.test(s.name))add('oyster-sauce',5);
  if(/咖喱/.test(s.name))add('curry',3);
  if(/干煸/.test(s.name))add('chili',1);
  const steam=/蒸/.test(s.name),stew=/炖|焖|煲|烧|汤/.test(s.name),egg=s.category==='egg',veg=s.category==='vegetable';
- const protein=ingredients.find(i=>foodById[i.foodId].category==='protein');
+ const animalProtein=ingredients.find(i=>meatIds.has(i.foodId)||foodById[i.foodId].animalProtein),tofuIngredients=ingredients.filter(i=>['tofu','silken-tofu','dried-tofu'].includes(i.foodId)),hasTofu=tofuIngredients.length>0;
+ const protein=animalProtein??ingredients.find(i=>foodById[i.foodId].category==='protein');
+ const supportingProteins=ingredients.filter(i=>foodById[i.foodId].category==='protein'&&i!==protein).map(i=>foodById[i.foodId].name).join('、');
  const produce=ingredients.filter(i=>foodById[i.foodId].category==='vegetable'||foodById[i.foodId].category==='carb').map(i=>foodById[i.foodId].name).join('、');
- const instructions=[`称取清单中的原料（1份）；${produce||'配料'}洗净切成适口大小。肉类、鱼虾另用砧板处理，按菜名切片、切丝或切块。`,
-  ...(protein&&!egg?[`${foodById[protein.foodId].name}加入清单中的生抽拌匀，腌5分钟；豆腐切块，不需要腌制。`]:[]),
-  steam?`将${egg?'打散的鸡蛋按蛋液与水约1:1.5混合，倒入碗中并盖盘':'鱼放在盘中，铺上姜葱'}，水沸后放入蒸锅蒸约${egg?'12–15':'10–15'}分钟，确认中心充分熟透。`:
-  stew?`锅中放入清单中的油，先炒香蒜姜和${protein?foodById[protein.foodId].name:'主要原料'}，再加入${produce||'其余配料'}及调味料。加水至食材约一半高度，盖锅小火${/牛腩|炖牛/.test(s.name)?'炖40–50分钟至肉软烂':'焖10–15分钟至熟透'}；汤类增加水量，最后调味。`:
+ const animalName=animalProtein?foodById[animalProtein.foodId].name:'',tofuNames=tofuIngredients.map(item=>foodById[item.foodId].name).join('、'),aromatics=ingredients.filter(item=>['garlic','ginger','spring-onion','onion'].includes(item.foodId)).map(item=>foodById[item.foodId].name).join('、'),cut=/丝/.test(s.name)?'切丝':/丁/.test(s.name)?'切丁':/片/.test(s.name)?'切片':'切成适口大小',prep=[produce?`${produce}洗净切成适口大小`:'' ,animalProtein?`${animalName}另用砧板处理并${cut}`:'',hasTofu?`${tofuNames}${/豆干/.test(s.name)?'切条':'切块'}`:''].filter(Boolean).join('；'),treatments=[animalProtein&&!egg&&ingredients.some(item=>item.foodId==='soy-sauce')?`${animalName}加入清单中的生抽拌匀，腌5分钟。`:'',hasTofu?`${tofuNames}不需要腌制。`:''].filter(Boolean);
+ const method=/滑蛋/.test(s.name)?`番茄先炒软出汁；鸡蛋打散后转小火倒入锅中，轻推至刚凝固，保持滑嫩并确认蛋液完全熟透。`:
+  /煎豆腐/.test(s.name)?`豆腐擦干表面水分。热锅放入清单中的油，将豆腐两面煎至金黄；再加入${produce||'配料'}和调味料翻炒至熟。`:
+  steam&&egg&&animalProtein?`${animalName}先炒至变色并确认无生肉色；鸡蛋打散，按蛋液与水约1:1.5混合后加入${animalName}，盖盘蒸12–15分钟至中心完全凝固。`:
+  steam&&egg?`鸡蛋打散，按蛋液与水约1:1.5混合，倒入碗中并盖盘；水沸后蒸12–15分钟至中心完全凝固。`:
+  steam&&animalProtein?`${animalName}放入盘中${aromatics?`，铺上${aromatics}`:''}；水沸后蒸10–15分钟，确认中心充分熟透。`:
+  stew?`锅中放入清单中的油，${aromatics?`先炒香${aromatics}，再放入`:'放入'}${protein?foodById[protein.foodId].name:'主要原料'}，加入${produce||'其余配料'}及调味料。加水至食材约一半高度，盖锅小火${/牛腩|炖牛/.test(s.name)?'炖40–50分钟至肉软烂':'焖10–15分钟至熟透'}；汤类增加水量，最后调味。`:
+  egg&&animalProtein?`鸡蛋打散。先用约一半食用油将${foodById[animalProtein.foodId].name}炒至完全熟透并盛出；再炒凝固蛋液，倒回${foodById[animalProtein.foodId].name}和其余配料翻炒均匀。`:
   egg?`鸡蛋打散。锅中加入约一半食用油，将蛋液炒至凝固后盛出；剩余油炒熟${produce||'配料'}，倒回鸡蛋并加入清单中的调味料，翻炒1分钟。`:
-  veg?`热锅加入清单中的油，蒜或调料炒香后加入${produce}，翻炒至熟透；${/四季豆/.test(s.name)?'四季豆可先焯煮，再炒至完全熟透。':'较硬的蔬菜可加少量水盖锅焖软。'}最后加入清单中的调味料。`:
-  `热锅加入清单中的油，先炒${protein?foodById[protein.foodId].name:'主要原料'}至变色，盛出；炒熟${produce||'配料'}，倒回主料和调味料翻炒2–3分钟，确认肉、鱼虾中心完全熟透。`,
+  veg?`热锅加入清单中的油，${aromatics?`先炒香${aromatics}，再加入`:'加入'}${produce}，翻炒至熟透；${/四季豆/.test(s.name)?'四季豆可先焯煮，再炒至完全熟透。':'较硬的蔬菜可加少量水盖锅焖软。'}最后加入清单中的调味料。`:
+  `热锅加入清单中的油，先炒${protein?foodById[protein.foodId].name:'主要原料'}至变色，盛出；炒熟${[supportingProteins,produce].filter(Boolean).join('、')||'其余配料'}，倒回主料和调味料翻炒2–3分钟${animalProtein?'，确认中心完全熟透':''}。`;
+ const instructions=[`称取清单中的原料（1份）；${prep||'按清单处理全部原料'}。`,...treatments,method,
   '按份数分装；及时冷藏，超出近期食用范围的份数当天冷冻。复热时整份充分加热。'];
- return {id:s.id,name:s.name,kind:veg?'vegetable':'meat',category:s.category,ingredients,instructions,cookTime:s.cookTime,equipment:[steam?'蒸锅':stew?'煮锅':'炒锅'],cuisine:'中式家常',storage:`冷藏建议${Math.min(s.storageDays,2)}天内使用；其余份数当天冷冻。复热时充分加热。`,freezerFriendly:s.prep&&!/生菜|黄瓜/.test(s.name),flavors:[/辣|麻婆|宫保|鱼香/.test(s.name)?'辣':'清淡',/番茄/.test(s.name)?'番茄':/黑椒/.test(s.name)?'黑椒':'咸香']};
+ return {id:s.id,name:s.name,kind:veg?'vegetable':classifyDishIngredients(ingredients,s.category),category:s.category,ingredients,instructions,cookTime:s.cookTime,equipment:[steam?'蒸锅':stew?'煮锅':'炒锅'],cuisine:'中式家常',storage:`冷藏建议${Math.min(s.storageDays,2)}天内使用；其余份数当天冷冻。复热时充分加热。`,freezerFriendly:s.prep&&!/生菜|黄瓜/.test(s.name),flavors:[/辣|麻婆|宫保|鱼香/.test(s.name)?'辣':'清淡',/番茄/.test(s.name)?'番茄':/黑椒/.test(s.name)?'黑椒':'咸香']};
 });
 
 const aliases:Record<string,string>={'去皮鸡腿肉':'chicken-thigh','鸡腿肉':'chicken-thigh','鸡胸肉':'chicken-breast','鸡胸':'chicken-breast','牛腩':'beef-brisket','瘦牛肉':'beef','牛肉':'beef','猪里脊':'tenderloin','瘦猪肉':'pork','肉末':'ground-pork','虾仁':'shrimp','白鱼':'basa','鱼肉':'basa','鱼片':'basa','北豆腐':'tofu','豆腐':'tofu','豆干':'dried-tofu','全麦吐司':'toast','全麦面包':'bread','大米':'rice','米饭':'rice','意面':'pasta','面条':'noodles','无糖豆浆':'soy-milk','豆浆':'soy-milk','无糖酸奶':'yogurt','牛奶':'whole-milk','咖啡':'coffee','食用油':'oil','青菜':'bok-choy','青椒':'pepper','香菇':'mushroom','包菜':'round-cabbage','白菜':'cabbage'};

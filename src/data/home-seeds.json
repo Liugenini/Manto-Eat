@@ -2000,5 +2000,163 @@
         "grams": 8
       }
     ]
+  },
+  {
+    "id": "chicken_014",
+    "name": "青椒鸡丝",
+    "category": "chicken",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      { "foodId": "chicken-breast", "grams": 140 },
+      { "foodId": "pepper", "grams": 150 },
+      { "foodId": "garlic", "grams": 6 },
+      { "foodId": "oil", "grams": 6 }
+    ]
+  },
+  {
+    "id": "chicken_015",
+    "name": "豆角炒鸡丁",
+    "category": "chicken",
+    "cookTime": 18,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      { "foodId": "chicken-breast", "grams": 140 },
+      { "foodId": "long-beans", "grams": 170 },
+      { "foodId": "garlic", "grams": 6 },
+      { "foodId": "oil", "grams": 6 }
+    ]
+  },
+  {
+    "id": "chicken_016",
+    "name": "洋葱鸡丝",
+    "category": "chicken",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      { "foodId": "chicken-breast", "grams": 140 },
+      { "foodId": "onion", "grams": 150 },
+      { "foodId": "oil", "grams": 6 }
+    ]
+  },
+  {
+    "id": "pork_019",
+    "name": "包菜炒肉丝",
+    "category": "pork",
+    "cookTime": 16,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      { "foodId": "tenderloin", "grams": 140 },
+      { "foodId": "round-cabbage", "grams": 170 },
+      { "foodId": "garlic", "grams": 5 },
+      { "foodId": "oil", "grams": 6 }
+    ]
+  },
+  {
+    "id": "pork_020",
+    "name": "土豆肉片",
+    "category": "pork",
+    "cookTime": 18,
+    "prep": true,
+    "storageDays": 3,
+    "ingredients": [
+      { "foodId": "pork", "grams": 140 },
+      { "foodId": "potato", "grams": 160 },
+      { "foodId": "pepper", "grams": 80 },
+      { "foodId": "oil", "grams": 6 }
+    ]
+  },
+  {
+    "id": "egg_013",
+    "name": "番茄滑蛋",
+    "category": "egg",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      { "foodId": "egg", "grams": 100 },
+      { "foodId": "tomato", "grams": 180 },
+      { "foodId": "oil", "grams": 6 }
+    ]
+  },
+  {
+    "id": "egg_014",
+    "name": "香菇蒸蛋",
+    "category": "egg",
+    "cookTime": 18,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      { "foodId": "egg", "grams": 100 },
+      { "foodId": "mushroom", "grams": 80 }
+    ]
+  },
+  {
+    "id": "tofu_010",
+    "name": "香煎豆腐",
+    "category": "tofu",
+    "cookTime": 15,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      { "foodId": "tofu", "grams": 200 },
+      { "foodId": "oil", "grams": 6 }
+    ]
+  },
+  {
+    "id": "tofu_011",
+    "name": "青椒煎豆腐",
+    "category": "tofu",
+    "cookTime": 16,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      { "foodId": "tofu", "grams": 180 },
+      { "foodId": "pepper", "grams": 120 },
+      { "foodId": "garlic", "grams": 5 },
+      { "foodId": "oil", "grams": 6 }
+    ]
+  },
+  {
+    "id": "veg_016",
+    "name": "醋溜白菜",
+    "category": "vegetable",
+    "cookTime": 10,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      { "foodId": "cabbage", "grams": 220 },
+      { "foodId": "oil", "grams": 5 }
+    ]
+  },
+  {
+    "id": "veg_017",
+    "name": "蒜香花菜",
+    "category": "vegetable",
+    "cookTime": 12,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      { "foodId": "cauliflower", "grams": 220 },
+      { "foodId": "garlic", "grams": 8 },
+      { "foodId": "oil", "grams": 5 }
+    ]
+  },
+  {
+    "id": "veg_018",
+    "name": "番茄包菜",
+    "category": "vegetable",
+    "cookTime": 14,
+    "prep": true,
+    "storageDays": 2,
+    "ingredients": [
+      { "foodId": "cabbage", "grams": 170 },
+      { "foodId": "tomato", "grams": 120 },
+      { "foodId": "oil", "grams": 5 }
+    ]
   }
 ]

@@ -5,7 +5,7 @@
 
 .homeShell :global(.main-shell) {
   margin-left: 230px;
-  padding: 8px 12px 18px 0;
+  padding: 0;
 }
 
 .homeShell :global(.topbar),
@@ -15,21 +15,21 @@
 
 .homeShell :global(.content) {
   max-width: none;
-  min-height: calc(100vh - 26px);
+  min-height: 100vh;
   padding: 0;
 }
 
 .homeSidebar {
   width: 230px;
-  padding: 60px 8px 22px;
-  border-right: 0;
-  background: rgba(255, 255, 255, 0.76) !important;
+  padding: 32px 22px 20px;
+  border-right: 1px solid var(--sidebar-border);
+  background: var(--sidebar) !important;
 }
 
 .homeBrand {
-  width: 106px;
-  height: 38px;
-  margin: 0 0 33px 15px;
+  width: 126px;
+  height: 40px;
+  margin: 0 0 38px 10px;
   padding: 0;
   border: 0;
   background: transparent;
@@ -48,10 +48,8 @@
 .homeNav :global(.nav-item) {
   min-height: 43px;
   padding: 0 14px;
-  border-radius: 5px;
   color: #667077;
   font-size: 13px;
-  font-weight: 450;
 }
 
 .homeNav :global(.nav-item svg) {
@@ -62,7 +60,6 @@
 .homeNav :global(.nav-item.active) {
   color: #202426;
   background: #e9edef;
-  font-weight: 600;
 }
 
 .homeNav :global(.nav-item.active)::before {
@@ -74,38 +71,15 @@
   content: "";
 }
 
-.homeSidebar :global(.account-entry) {
-  padding: 0;
-}
-
-.homeSidebar :global(.account-trigger) {
-  justify-content: flex-start;
-  padding: 7px;
-  border: 0;
-  background: transparent;
-}
-
-.homeSidebar :global(.account-copy),
-.homeSidebar :global(.account-chevron) {
-  display: none;
-}
-
-.homeSidebar :global(.account-avatar) {
-  width: 34px;
-  height: 34px;
-  color: #72787c;
-  background: #d8dcde;
-}
-
 .homeSyncLine {
   display: none;
 }
 
 .homeCanvas {
-  min-height: calc(100vh - 26px);
+  min-height: 100vh;
   padding: clamp(128px, 21vh, 144px) clamp(36px, 5vw, 64px) 70px;
-  border: 1px solid #dce2e4;
-  border-radius: 8px;
+  border: 0;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.94);
 }
 
@@ -128,7 +102,7 @@
   margin: 0;
   padding-left: 22px;
   transform: translateY(8px);
-  font-family: "Unifont", monospace;
+  font-family: var(--font-home-pixel), monospace;
   font-size: clamp(34px, 4.2vw, 42px);
   font-weight: 400;
   line-height: 1.25;
@@ -157,6 +131,28 @@
 
 .budgetPanel {
   margin-top: 30px;
+}
+
+.profileGuidance {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 14px;
+  color: #7a8388;
+  font-family: "Noto Sans SC Variable", sans-serif;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.profileGuidance button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #b84f31;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .budgetInput {
@@ -298,6 +294,13 @@
 
   .budgetPanel {
     margin-top: 32px;
+  }
+
+  .profileGuidance {
+    flex-wrap: wrap;
+    margin-inline: auto;
+    max-width: 28em;
+    text-align: center;
   }
 }
 

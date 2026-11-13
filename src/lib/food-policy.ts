@@ -1,7 +1,8 @@
 import { foodById } from '@/data/foods';
 import type { Preferences, PurchaseSpec } from './types';
 
-export const meatIds = new Set(['chicken-breast', 'chicken-thigh', 'pork', 'tenderloin', 'beef', 'basa', 'sole', 'shrimp', 'salmon']);
+// 只有实际的畜禽肉、鱼和虾属于荤菜。鸡蛋和豆制品仍参与营养计算，但不占荤菜名额。
+export const meatIds = new Set(['chicken-breast', 'chicken-thigh', 'pork', 'tenderloin', 'ground-pork', 'pork-belly', 'beef', 'beef-brisket', 'basa', 'sole', 'shrimp', 'salmon']);
 export const pantryIds = new Set(['oil', 'salt', 'soy-sauce', 'black-pepper', 'curry', 'chili', 'vinegar']);
 export const reserveIds = new Set(['rice', 'brown-rice', 'oats', 'noodles', 'pasta']);
 const family: Record<string, string> = {
